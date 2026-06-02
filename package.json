@@ -1,7 +1,7 @@
 {
   "name": "controller",
   "description": "Commands and Action Abstractions for Dojo",
-  "version": "1.8.0",
+  "version": "1.17.0",
   "maintainers": [{
       "name": "Kitson Kelly"
   }],
@@ -31,7 +31,7 @@
     "Commands"
   ],
   "peerDependencies": {
-    "dojo": "~1.17.0"
+    "dojo": "~1.17.3"
   },
   "dojoBuild": "controller.profile.js"
 }
