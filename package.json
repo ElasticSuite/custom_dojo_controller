@@ -30,7 +30,7 @@
     "Actions",
     "Commands"
   ],
-  "dependencies": {
+  "peerDependencies": {
     "dojo": "~1.17.0"
   },
   "dojoBuild": "controller.profile.js"
